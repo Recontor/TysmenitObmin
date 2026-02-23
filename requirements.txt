@@ -1,0 +1,18 @@
+# Основні
+aiogram==3.24.0                 # остання стабiльна версiя aiogram (Telegram bot framework) :contentReference[oaicite:0]{index=0}
+python-dotenv==1.2.1           # актуальна версія python-dotenv (згідно SBOM) :contentReference[oaicite:1]{index=1}
+
+# База даних
+aiosqlite==0.21.0              # остання стабiльна версiя aiosqlite :contentReference[oaicite:2]{index=2}
+
+# Робота з мережею та сервером
+aiohttp==3.13.3                # актуальна стабiльна версiя aiohttp :contentReference[oaicite:3]{index=3}
+aiosignal==1.4.0               # остання стабiльна версiя aiosignal :contentReference[oaicite:4]{index=4}
+attrs==25.4.0                  # остання стабiльна версiя attrs :contentReference[oaicite:5]{index=5}
+frozenlist==1.8.0              # актуальна версiя frozenlist :contentReference[oaicite:6]{index=6}
+multidict==6.7.0               # актуальна версiя multidict :contentReference[oaicite:7]{index=7}
+propcache==0.4.1               # актуальна версiя propcache :contentReference[oaicite:8]{index=8}
+yarl==1.22.0                   # актуальна версiя yarl :contentReference[oaicite:9]{index=9}
+
+# Логування та зручність (опціонально)
+certifi==2025.11.12            # остання стабiльна версiя certifi :contentReference[oaicite:10]{index=10}
